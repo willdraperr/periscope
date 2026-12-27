@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="oxblood">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Periscope</title>
+<script>
+(function(){var r=document.documentElement,t,a;
+try{t=localStorage.getItem('dispatch-theme');a=localStorage.getItem('dispatch-accent')}catch(e){}
+r.setAttribute('data-mode',t||r.getAttribute('data-theme')||'light');
+if(a)r.setAttribute('data-accent',a)})();
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,900;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@500,600&display=swap">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header class="mast">
+    <button type="button" id="mode" role="switch" aria-checked="false" aria-keyshortcuts="M" aria-label="Dark mode (M)" title="Dark mode (M)"><svg viewBox="0 0 72 36" aria-hidden="true"><rect class="sky" x="1" y="1" width="70" height="34" rx="17"/><g class="sun"><circle cx="54" cy="13" r="4.5"/><path d="M54 4.5v2M54 19.5v2M45.5 13h2M60.5 13h2M48 7l1.4 1.4M58.6 17.6 60 19M48 19l1.4-1.4M58.6 8.4 60 7"/></g><g class="moon"><path d="M21 8a6.5 6.5 0 1 1-8 8.6A5.4 5.4 0 0 0 21 8z"/><path class="star" d="M28 8h.01M31 16h.01M9 9h.01"/></g><g class="peri"><g class="head"><path class="tube" d="M16 30V9a2 2 0 0 1 2-2h8v7h-4v16z"/><ellipse class="lens" cx="26.5" cy="10.5" rx="2" ry="3.5"/></g></g><path class="sea" d="M3 25q4-3 8 0t8 0t8 0t8 0t8 0t8 0t8 0t8 0q3-2 5-1C68 31 63 35 54 35H18C9 35 4 31 3 25z"/><text class="key" x="36" y="33">M</text></svg></button>
+    <svg class="logo" viewBox="0 0 240 220" aria-hidden="true" focusable="false"><g class="scope"><rect class="f2" x="104" y="52" width="32" height="140"/><g class="thin"><path d="M108 70h9"/><path d="M108 75h5"/><path d="M108 80h5"/><path d="M108 85h5"/><path d="M108 90h5"/><path d="M108 95h9"/><path d="M108 100h5"/><path d="M108 105h5"/><path d="M108 110h5"/><path d="M108 115h5"/><path d="M108 120h9"/><path d="M108 125h5"/><path d="M108 130h5"/><path d="M108 135h5"/><path d="M108 140h5"/><path d="M108 145h9"/><path d="M108 150h5"/><path d="M108 155h5"/><path d="M108 160h5"/><path d="M108 165h5"/><path d="M108 170h9"/></g><path class="dash" d="M108 56l24-24M108 188l24-24"/><path class="f1" d="M100 24H148V62H100Z"/><path class="f3" d="M148 28h12v30h-12z"/><ellipse class="acc" cx="160" cy="43" rx="6" ry="15"/><rect class="f3" x="97" y="62" width="46" height="9" rx="2"/><rect class="f3" x="97" y="120" width="46" height="9" rx="2"/><path class="f1" d="M104 166H92v30h44v-30z"/><path class="f3" d="M92 170H78v22h14zM78 172l-12-4v26l12-4z"/><path d="M136 180h22"/><rect class="f3" x="158" y="174" width="18" height="12" rx="6"/><rect class="f3" x="99" y="192" width="42" height="10" rx="2"/><circle class="acc" cx="120" cy="100" r="5"/></g><path class="thin dash" d="M172 43h40"/><path d="M36 202H204"/><path class="thin" d="M54 209q8-5 16 0t16 0M150 209q8-5 16 0t16 0M104 213q8-5 16 0t16 0"/></svg>
+    <h1 id="name">The Periscope</h1>
+    <p class="issue-line" id="issue-line"></p>
+    <p class="teasers" id="teasers"></p>
+  </header>
+  <div id="stories"><p>Loading the latest issue.</p></div>
+  <nav class="archive" aria-labelledby="past"><h2 id="past">Issues</h2><ul id="issues"></ul></nav>
+</main>
+<footer>
+  <div class="accents" role="group" aria-label="Accent colour, key C">
+    <button type="button" class="dot" data-accent="rust" title="Rust" aria-label="Rust"></button>
+    <button type="button" class="dot" data-accent="oxblood" title="Oxblood" aria-label="Oxblood"></button>
+    <button type="button" class="dot" data-accent="forest" title="Forest" aria-label="Forest"></button>
+    <button type="button" class="dot" data-accent="ink" title="Ink blue" aria-label="Ink blue"></button>
+    <button type="button" class="dot" data-accent="ochre" title="Ochre" aria-label="Ochre"></button>
+    <button type="button" class="dot" data-accent="plum" title="Plum" aria-label="Plum"></button>
+    <kbd>C</kbd>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
