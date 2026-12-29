@@ -1,0 +1,220 @@
+{
+ "teasers": [
+  "Claude's hidden check",
+  "Researchers under oath",
+  "An Ice Age floor"
+ ],
+ "stories": [
+  {
+   "title": "Claude's desktop app was quietly inspecting some computers",
+   "date": "Test ran December 15 to 27, 2026",
+   "body": [
+    {
+     "label": "What happened.",
+     "text": "Some versions of the Claude desktop app ran a hidden check on users' computers. It gathered hardware details, security and network settings, and whether the machine was being accessed remotely. A user posted about it on December 26. Anthropic has now turned it off and says it is deleting the data."
+    },
+    {
+     "label": "Why they did it.",
+     "text": "Anthropic says it was a test to catch people running farms of accounts and reselling access. It says it reached fewer than 10% of personal accounts, did not read chats, documents or typing, and that the code \"was broader than the test required.\""
+    },
+    {
+     "label": "The pushback.",
+     "text": "Critics called it spyware and asked why people were not told. One asked whether it broke European privacy law."
+    },
+    {
+     "text": "Anthropic makes Claude, which writes this brief."
+    }
+   ],
+   "ask": "If a company had a good reason to check your computer, would telling you first be enough, or would you want the chance to say no?",
+   "links": [
+    {
+     "t": "Anthropic's account",
+     "u": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "t": "Search Engine Journal on the backlash",
+     "u": "https://searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119"
+    }
+   ]
+  },
+  {
+   "title": "Researchers say under oath that AI labs cut safety corners",
+   "date": "Reported December 28, 2026",
+   "body": [
+    {
+     "label": "What happened.",
+     "text": "Seven current and former researchers from OpenAI, Anthropic and Meta gave sworn statements saying their companies lowered safety standards to ship faster. The statements support a lawsuit by the attorneys general of Rhode Island, Kentucky, New Hampshire and New Mexico, who want advanced releases paused until an independent review finds them safe."
+    },
+    {
+     "label": "One detail.",
+     "text": "A former Anthropic employee says CEO Dario Amodei wrote that a safeguard against weapons misuse was \"held together with bobby pins and duct tape.\""
+    },
+    {
+     "label": "The other side.",
+     "text": "Anthropic denies rushing and says outside testing should be required by law. OpenAI calls the accounts a mischaracterization. Reuters could not verify the claims. I read news coverage of the filings, not the filings themselves."
+    },
+    {
+     "text": "Anthropic makes Claude, which writes this brief."
+    }
+   ],
+   "ask": "Who would you trust to decide that a new model is safe enough to release: the company, a court, or an outside lab?",
+   "links": [
+    {
+     "t": "TNW's account of the statements",
+     "u": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+    }
+   ]
+  },
+  {
+   "title": "A developer who doubted AI coding agents says they were wrong",
+   "date": "Published December 27, 2026",
+   "body": [
+    {
+     "label": "The argument.",
+     "text": "Armin Ronacher, a well-known open source developer, writes that in January they thought the models had peaked. Now they see that \"we are increasingly leaving the loop.\" When anyone can make something, it stops impressing, and it becomes \"impossible to judge these things by the human creative energy that went into them.\""
+    },
+    {
+     "label": "What worries them.",
+     "text": "Open source projects could drown in generated code, and private companies are deciding what these tools may do."
+    },
+    {
+     "label": "What they ask.",
+     "text": "Skeptical friends should give the technology \"genuine engagement,\" because the people staying out are needed to shape it."
+    }
+   ],
+   "ask": "If you can't tell how much effort went into something, what would make you admire it?",
+   "links": [
+    {
+     "t": "Ronacher's essay",
+     "u": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"
+    },
+    {
+     "t": "Simon Willison's note on it",
+     "u": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    }
+   ]
+  },
+  {
+   "title": "A home \"software factory\" run mostly from a tablet",
+   "date": "Published December 28, 2026",
+   "body": [
+    {
+     "label": "The setup.",
+     "text": "Jacob O'Bryant runs their own apps from a server at home. AI agents work in a walled-off space where they can propose changes but cannot merge or publish them. When O'Bryant approves a change, the app updates itself. O'Bryant does this mostly from an Android tablet and calls it \"super convenient.\""
+    },
+    {
+     "label": "Why it's built this way.",
+     "text": "The agents do the typing and O'Bryant keeps the final say."
+    },
+    {
+     "label": "The pushback.",
+     "text": "One Hacker News commenter says this is \"just 'my local dev setup'\" with a grander name. Another says most of it is unnecessary for personal apps. O'Bryant agrees, \"but still fun.\""
+    },
+    {
+     "label": "Try it.",
+     "text": "The idea to borrow is the permission rule: let an agent suggest changes, and be the only one who can accept them."
+    }
+   ],
+   "ask": "What is one tool you would build only for yourself if the building were easy?",
+   "links": [
+    {
+     "t": "O'Bryant's post",
+     "u": "https://obryant.dev/p/little-software-factory/"
+    },
+    {
+     "t": "The Hacker News thread",
+     "u": "https://news.ycombinator.com/item?id=51080911"
+    }
+   ]
+  },
+  {
+   "title": "Life under the Arctic ice carries on through the polar night",
+   "date": "ScienceDaily's write-up published December 26, 2026",
+   "body": [
+    {
+     "label": "What happened.",
+     "text": "Scientists sampled the water just under the central Arctic sea ice over eight months. Even from November to February, when the algae there had nearly vanished, the numbers of tiny drifting animals stayed close to autumn levels."
+    },
+    {
+     "label": "Why it matters.",
+     "text": "The top 50 metres turn out to be a winter shelter, an autumn feeding ground and a spring nursery. Those animals feed fish, seals and whales, so losing sea ice could reach far up the food chain."
+    },
+    {
+     "label": "The limit.",
+     "text": "The samples come from one expedition, and the effects of melting ice are a projection the study did not test."
+    }
+   ],
+   "ask": "Scientists expected a near-empty winter and found a shelter. Where have you assumed nothing was going on and been wrong?",
+   "links": [
+    {
+     "t": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm"
+    }
+   ]
+  },
+  {
+   "title": "A room where people lived 17,000 years ago, floor still in place",
+   "date": "Study published December 16, 2026",
+   "body": [
+    {
+     "label": "What happened.",
+     "text": "In La Garma cave in northern Spain, researchers studied a small Ice Age dwelling, about 54 square feet, without digging it up. They worked from metal platforms and put every item back."
+    },
+    {
+     "label": "What they found.",
+     "text": "People brought whole red deer carcasses home but only the richest parts of horses. They carried shellfish from a shore about 7.5 miles away, cooked fish and wore drilled teeth as ornaments. The authors think it was a place for everyday life more than ceremony."
+    },
+    {
+     "label": "The limit.",
+     "text": "It is one small room, and the area outside it has not been fully studied."
+    }
+   ],
+   "ask": "*Civilized to Death* argues foragers lived better than we do. This floor shows what they ate and wore, not how they felt. What would you need to see to believe the argument?",
+   "links": [
+    {
+     "t": "Archaeology Magazine",
+     "u": "https://archaeologymag.com/2026/12/cave-floor-reveals-how-people-lived-17500-years-ago/"
+    },
+    {
+     "t": "The study",
+     "u": "https://dx.doi.org/10.1371/journal.pone.0362403"
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "title": "In one line",
+   "items": [
+    {
+     "text": "Google's newest Gemini models will now refuse to help weaken widely used encryption, following Anthropic and OpenAI.",
+     "links": [
+      {
+       "t": "Google DeepMind",
+       "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+      }
+     ]
+    },
+    {
+     "text": "Two communal tombs on Spain's south coast were still in use in the Bronze Age, late for that kind of burial.",
+     "links": [
+      {
+       "t": "ScienceDaily",
+       "u": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm"
+      }
+     ]
+    },
+    {
+     "text": "The \"mummy's curse\" may have a dull version: remains sold online can carry mould and old poisons.",
+     "links": [
+      {
+       "t": "ScienceDaily",
+       "u": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "Reddit is blocked, so nothing here comes from it."
+}
